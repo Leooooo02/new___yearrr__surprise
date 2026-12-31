@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe8f0">
+<title>A Little Forever — For You 💗</title>
+<style>
+:root{--pink:#f06d9c;--rose:#a83e6c;--ink:#67304a;--pale:#fff5f8;--line:#ffd0df}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;
+background:radial-gradient(ellipse at top,#ffe0eb 0,#fff1f6 48%,#fffafd 100%);overflow-x:hidden}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.floaty{position:absolute;bottom:-45px;opacity:.55;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+main{position:relative;z-index:1;width:min(94%,760px);margin:28px auto 50px;padding:clamp(20px,5vw,48px);
+background:#ffffffdf;border:1px solid var(--line);border-radius:30px;box-shadow:0 20px 70px #a83e6c20;text-align:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#bd6386}
+h1{font-size:clamp(2.5rem,9vw,5rem);line-height:.98;margin:15px 0;color:var(--rose);font-weight:normal}
+.sub{font-size:1.1rem;line-height:1.7;max-width:560px;margin:0 auto 22px}
+.bigheart{font-size:56px;display:inline-block;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.16)}}
+button{font:15px Arial,sans-serif;border:0;border-radius:99px;padding:13px 21px;margin:7px;cursor:pointer;
+background:linear-gradient(135deg,#ff91b5,#e9578e);color:white;box-shadow:0 8px 20px #e9578e30;transition:.2s}
+button:hover{transform:translateY(-2px);filter:saturate(1.1)}
+button.secondary{background:#fff0f5;color:#a83e6c;border:1px solid #ffc9dc;box-shadow:none}
+.panel{display:none;text-align:left;margin:22px 0 0;padding:clamp(18px,4vw,28px);border-radius:22px;
+background:var(--pale);border:1px solid var(--line);font-size:1.06rem;line-height:1.85;white-space:pre-line}
+.panel.show{display:block;animation:fade .65s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.sign{text-align:right;color:#ad4d76;font-style:italic;margin-top:18px}
+.divider{color:#e78aaa;letter-spacing:8px;margin:22px 0}
+.promise{background:#fff;border:1px dashed #f3a9c2;border-radius:18px;padding:18px;margin-top:22px;line-height:1.7}
+.promise strong{color:#a83e6c}
+.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.reason{background:#fff;border:1px solid #ffdae5;border-radius:15px;padding:13px 10px;font-size:.96rem;line-height:1.5;min-height:76px}
+.reason button{margin:0;padding:8px 12px;font-size:13px}
+#reasonText{min-height:55px;text-align:center;color:#a83e6c;font-style:italic;padding:12px}
+#secret{display:none;text-align:center;font-size:1.1rem;line-height:1.8;padding:20px;background:#fff;border-radius:18px;margin-top:15px}
+#secret.show{display:block;animation:fade .5s}
+.footer{font:12px Arial,sans-serif;color:#b06b88;margin-top:30px}
+#toast{position:fixed;z-index:5;bottom:20px;left:50%;transform:translateX(-50%);background:#8d3c61;color:white;
+padding:11px 18px;border-radius:30px;font:13px Arial,sans-serif;opacity:0;transition:.3s;pointer-events:none}
+#toast.on{opacity:1}
+@media(max-width:480px){main{margin:12px auto 30px}.reasons{grid-template-columns:1fr 1fr}button{padding:12px 16px}}
+</style>
+</head>
+<body>
+<div id="sky"></div><div id="toast"></div>
+<main>
+  <div class="kicker">a tiny corner of the internet, made just for you</div>
+  <div class="bigheart">💗</div>
+  <h1>To my<br>pasandida aurat</h1>
+  <p class="sub">One new year, a thousand wishes, and one person I hope to keep choosing in all the years ahead. 🥹</p>
+  <button id="openLetter">Open your letter 💌</button>
+  <button class="secondary" id="surpriseBtn">A little surprise ✨</button>
+
+  <section class="panel" id="letter">
+Happyyyy New Yearrrrr, meri babyyyy!! 💗
+
+I hope this year is gentle with you. May it bring you the happiness you deserve, the dreams you've been quietly wishing for, and a thousand little reasons to smile.
+
+You are special to me in ways I don't always know how to explain. Your silly little habits, your cute nakhre, your way of talking, your laughter and even the tiniest details about you make my days feel warmer. You never have to pretend to be someone else around me. I like you for being exactly you.
+
+And here's my favourite wish: I want every New Year in my life to begin with you. 2027, 2028, 2030 and all the years still waiting for us. I want more conversations, more laughter, more memories and more chances to make you feel appreciated.
+
+I can't promise that every day will be perfect, but I can promise to keep choosing kindness, honesty, patience and understanding. You deserve to feel cared for, respected and loved—not just on New Year's, but on ordinary Tuesdays too.
+
+Also, madam, please stop being this cute. It's becoming very difficult to act normal around you. 🙈💋
+
+Here's to another year of us, our little moments and all the beautiful memories still to come. ❤️
+    <div class="sign">With lots and lots of love,<br>Your favourite person 💌</div>
+  </section>
+
+  <div class="divider">✦ ♥ ✦</div>
+  <h2 style="font-weight:normal;color:#a83e6c">A few little reminders...</h2>
+  <p class="sub" style="font-size:.98rem">Tap a heart whenever you need a reminder of how special you are. 💞</p>
+  <div class="reasons">
+    <div class="reason"><button class="reasonBtn" data-msg="Because your smile has a way of making an ordinary day feel special. 💗">♡ Tap me</button><br>Your smile</div>
+    <div class="reason"><button class="reasonBtn" data-msg="Because your silly little side is one of my favourite things about you. 🥹">♡ Tap me</button><br>Your cute side</div>
+    <div class="reason"><button class="reasonBtn" data-msg="Because I love hearing what you think, even when we're talking about absolutely nothing. 💌">♡ Tap me</button><br>Your conversations</div>
+    <div class="reason"><button class="reasonBtn" data-msg="Because you don't need to do anything extra to matter. Being you is already enough. 🌷">♡ Tap me</button><br>Simply being you</div>
+  </div>
+  <div id="reasonText">Your little reminder will appear here... ✨</div>
+
+  <div class="promise">
+    <strong>My New Year wish for us</strong><br>
+    Not just to count the years, but to fill them with patience, laughter, trust, little adventures and memories worth keeping. One year at a time. 💗
+  </div>
+
+  <button class="secondary" id="secretBtn">One last secret... 🤫</button>
+  <div id="secret">If I get to make one wish at midnight, it won't be for a perfect year. It'll be for more moments with you in it. And if you blush reading this, then mission accomplished, pretty girl. 🙈💘</div>
+  <div class="footer">Made with a little extra love · Happy New Year 2027 ✨</div>
+</main>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<30;i++){
+ const el=document.createElement('span');el.className='floaty';el.textContent=['♥','♡','✦','💗'][i%4];
+ el.style.left=Math.random()*100+'%';el.style.fontSize=(13+Math.random()*23)+'px';
+ el.style.animationDuration=(9+Math.random()*13)+'s';el.style.animationDelay=(-Math.random()*20)+'s';sky.appendChild(el);
+}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1900)}
+document.getElementById('openLetter').onclick=()=>{document.getElementById('letter').classList.add('show');document.getElementById('openLetter').textContent='Opened with love 💗';};
+document.getElementById('surpriseBtn').onclick=()=>{for(let i=0;i<24;i++){const e=document.createElement('span');e.textContent=['💗','💕','✨','🌸'][i%4];e.style.cssText=`position:fixed;z-index:4;left:${Math.random()*100}vw;top:-30px;font-size:${18+Math.random()*20}px;pointer-events:none;transition:transform 2.4s linear,opacity 2.4s;`;document.body.appendChild(e);requestAnimationFrame(()=>{e.style.transform=`translateY(${window.innerHeight+80}px) rotate(${Math.random()*500}deg)`;e.style.opacity='0'});setTimeout(()=>e.remove(),2500);}toast('A little shower of love, just for you 💗');};
+document.querySelectorAll('.reasonBtn').forEach(b=>b.onclick=()=>{document.getElementById('reasonText').textContent=b.dataset.msg;});
+document.getElementById('secretBtn').onclick=()=>{const s=document.getElementById('secret');s.classList.toggle('show');document.getElementById('secretBtn').textContent=s.classList.contains('show')?'You found my secret 💗':'One last secret... 🤫';};
+</script>
+</body>
+</html>
